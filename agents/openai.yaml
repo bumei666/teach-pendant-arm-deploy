@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach Pendant ARM Deploy"
+  short_description: "Cross-build and deploy to the armv7 pendant"
+  default_prompt: "Use $teach-pendant-arm-deploy to cross-build the current teach_pandant workspace and deploy it to the armv7 board with auto-start."
